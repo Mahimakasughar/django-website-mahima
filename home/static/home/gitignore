@@ -1,0 +1,12 @@
+venv/
+
+# Byte-compiled / optimized / DLL files
+_pycache_/
+*.py[cod]
+*.sqlite3
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
